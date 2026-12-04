@@ -18,7 +18,7 @@ Mas ó, não paro só no código — pra mim, o jogo é resolver problemas reais
 ## Projetos & Portfólio
 
 Quer dar uma olhada nos projetos que já fiz?  
-👉 [Meu portfólio pessoal](https://dantegabriel-tech.netlify.app/) — dá uma conferida, tem coisa maneira lá!  
+👉 [Meu portfólio pessoal]([https://dantegabriel-tech.netlify.app/](https://dantebaldez.vercel.app/)) — dá uma conferida, tem coisa maneira lá!  
 👉 [Meu GitHub](https://github.com/dantegl) — código na prática, direto do front.
 
 ---
